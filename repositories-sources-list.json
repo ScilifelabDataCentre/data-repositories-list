@@ -1,5 +1,4 @@
 [
-
   {
     "Title": "GWAS Catalog",
     "short_title": "GWAS Catalog",
@@ -27,9 +26,9 @@
     "id": "gwas",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -59,9 +58,9 @@
     "id": "biomodels",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -91,9 +90,9 @@
     "id": "gisaid",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -123,9 +122,9 @@
     "id": "ecdc-tuberculosis",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -155,9 +154,9 @@
     "id": "genevestigator",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -187,9 +186,9 @@
     "id": "alphafold-db",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -219,9 +218,9 @@
     "id": "pride",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -251,9 +250,9 @@
     "id": "decipher",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -283,9 +282,9 @@
     "id": "gdc",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -315,9 +314,9 @@
     "id": "ngp",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -347,9 +346,9 @@
     "id": "precision-medicine-portal",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -379,9 +378,9 @@
     "id": "hpa",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -411,9 +410,9 @@
     "id": "bioimage-model-zoo",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -443,9 +442,9 @@
     "id": "amr-portal",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -475,9 +474,9 @@
     "id": "ensembl-genomes",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -507,9 +506,9 @@
     "id": "chebi",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -530,7 +529,7 @@
     "image_border": true,
     "url": "https://www.cellosaurus.org/",
     "provider": "N/A",
-    "European": "N/A",
+    "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Reuse"],
@@ -539,9 +538,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -571,9 +570,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -591,10 +590,10 @@
     "search_tags": ["resource", "disease", "human variations", "variants", "clinical genetics", "annotation", "reference sequences", "somatic variants", "ClinVar", "ClinGen", "Genes and genomes", "Clinical"],
     "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/clinvar.png",
     "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/clinvar.png",
-    "image_border": "N/A",
+    "image_border": false,
     "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
     "provider": "N/A",
-    "European": "N/A",
+    "European": false,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Share", "Reuse"],
@@ -603,9 +602,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -626,7 +625,7 @@
     "image_border": true,
     "url": "https://www.ncbi.nlm.nih.gov/geo/",
     "provider": "N/A",
-    "European": "N/A",
+    "European": false,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Share", "Reuse"],
@@ -635,9 +634,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -655,10 +654,10 @@
     "search_tags": ["adiposetissue", "proteins", "transcriptome", "single-cell", "genetics", "ATportal", "Proteins and proteomes", "Genes and genomes", "Clinical"],
     "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/ATportal.png",
     "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/atportal.png",
-    "image_border": "N/A",
+    "image_border": false,
     "url": "https://adiposetissue.org",
     "provider": "N/A",
-    "European": "N/A",
+    "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Reuse"],
@@ -667,9 +666,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -687,7 +686,7 @@
     "search_tags": ["Data submission", "Data repository", "NBIS", "SciLifeLab", "Data Centre", "Tool", "Figshare", "SciLifeLab Data Repository", "Data Repository", "repository", "share", "institutional repository"],
     "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/figshare.jpg",
     "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/figshare.png",
-    "image_border": "N/A",
+    "image_border": false,
     "url": "https://scilifelab.figshare.com/",
     "provider": "SciLifeLab",
     "European": true,
@@ -699,9 +698,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -719,10 +718,10 @@
     "search_tags": ["Figshare", "general-purpose", "repository"],
     "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/figshare.jpg",
     "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/figshare.png",
-    "image_border": "N/A",
+    "image_border": false,
     "url": "https://figshare.com/",
     "provider": "Figshare",
-    "European": "N/A",
+    "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
     "rdlc_phase": ["Share", "Reuse"],
@@ -731,9 +730,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -751,7 +750,7 @@
     "search_tags": ["NBIS", "AIDA Data Hub", "Compute resources", "Helpdesk", "Medical imaging", "AI", "Artificial intelligence", "Clinical innovation", "Data Sharing", "Policy support", "Application expertise", "Pathology", "Radiology", "Datasets", "share", "AIDA Data Sharing Policy", "human data"],
     "images_w_background": "N/A",
     "images_no_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_no_background/aida.png",
-    "image_border": "N/A",
+    "image_border": true,
     "url": "https://datahub.aida.scilifelab.se/",
     "provider": "AIDA",
     "European": true,
@@ -763,9 +762,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -783,7 +782,7 @@
     "search_tags": ["Swedish Reference Genome Portal", "Genome", "Genome assembly", "Genome annotation", "Genomic annotation", "Data track", "Genome browser", "JBrowse", "Data visualisation", "Data sharing", "Tool", "SciLifeLab", "Data Centre", "The Swedish Reference Genome Portal", "reuse", "data catalogue", "repository"],
     "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/genome-portal.png",
     "images_no_background": "N/A",
-    "image_border": "N/A",
+    "image_border": false,
     "url": "https://genomes.scilifelab.se",
     "provider": "SciLifeLab",
     "European": true,
@@ -795,9 +794,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
     {
@@ -925,7 +924,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1013,7 +1012,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1115,7 +1114,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1198,7 +1197,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1263,7 +1262,7 @@
       "OneDep"
     ],
     "images_w_background": "https://raw.githubusercontent.com/ScilifelabDataCentre/data-repositories-list/main/images_w_background/EMDB.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/emdb",
     "provider": "EMBL-EBI, UK (member of wwPDB)",
@@ -1293,7 +1292,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1382,7 +1381,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1485,7 +1484,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1576,7 +1575,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1656,11 +1655,11 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
-      "Unknown"
+      "N/A"
     ],
     "metadata_source": [
       "N/A"
@@ -1761,7 +1760,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1818,8 +1817,8 @@
       "restricted access",
       "data publication"
     ],
-    "images_w_background": "",
-    "images_no_background": "",
+    "images_w_background": "N/A",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://datarepository.kth.se",
     "provider": "KTH Royal Institute of Technology, Sweden",
@@ -1845,7 +1844,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1928,7 +1927,7 @@
     "registry_cohort_category": [
       "N/A"
     ],
-    "registry centre": [
+    "registry_centre": [
       "N/A"
     ],
     "start_date": [
@@ -1946,7 +1945,7 @@
     "info_type": ["Data source"],
     "repository_type": ["Discipline‑specific repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["participant data"],
+    "data_type": ["Participant Data"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Infectious Diseases"],
@@ -1984,7 +1983,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2016,7 +2015,7 @@
       "resistance bank"
     ],
     "images_w_background": "images_w_background/resistance_bank.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": false,
     "url": "https://resistancebank.org/",
     "provider": "Resistance Bank",
@@ -2029,7 +2028,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2073,7 +2072,8 @@
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_cohort_category": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2118,7 +2118,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2157,7 +2157,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2196,7 +2196,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2238,7 +2238,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2284,7 +2284,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2318,7 +2318,7 @@
     "id": "eva",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2352,7 +2352,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2386,7 +2386,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2414,7 +2414,7 @@
       "metabolics experiments"
     ],
     "images_w_background": "images_w_background/metabolights.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/metabolights",
     "provider": "EMBL-EBI",
@@ -2427,7 +2427,7 @@
     "id": "metabolights",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2438,7 +2438,7 @@
     "info_type": ["Data repository"],
     "repository_type": ["Discipline‑specific repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Chemical biology","Molecular and cellular structures"],
+    "data_type": ["Chemical Biology","Molecular and Cellular Structures"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
@@ -2459,7 +2459,7 @@
       "ELIXIR Core Data Resource"
     ],
     "images_w_background": "images_w_background/lipid_maps.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.lipidmaps.org/",
     "provider": "N/A",
@@ -2472,7 +2472,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2483,7 +2483,7 @@
     "info_type": ["Data repository"],
     "repository_type": ["Controlled access repository"],
     "rdm_data_type": ["Raw Reads", "Genotypes","Controlled Access Data"],
-    "data_type": ["Genes and genomes","Phenotypic","Clinical"],
+    "data_type": ["Genes and Genomes","Phenotypic","Clinical"],
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Clinical Genomics", "Precision Medicine"],
     "disease_type": ["Genetic Disorders","Cancer","Developmental Disorders","Psychiatric Disorders","Various Diseases"],
@@ -2508,7 +2508,7 @@
     "images_no_background": "images_no_background/ega.png",
     "image_border": true,
     "url": "https://ega-archive.org",
-    "provider": ["EMBL-EBI", "CRG"],
+    "provider": "EMBL-EBI and CRG",
     "European": true,
     "related": ["fastq", "bam", "fasta", "vcf"],
     "submission_guidelines": "https://ega-archive.org/submission/metadata/submission/sequencing-phenotype/submitter-portal",
@@ -2518,7 +2518,7 @@
     "id": "ega",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2529,9 +2529,9 @@
     "info_type": ["Data repository"],
     "repository_type": ["Discipline‑specific repository"],
     "rdm_data_type": ["Expression Matrices", "Count Tables", "Raw Reads", "Single-cell RNA-seq", "Microarray Data"],
-    "data_type": ["Genes and genomes"],
+    "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
-    "analysis_type": ["Genomics","Transcriptomics", "Epigenomics", "Single-cell Transcriptomics", "Spatial Omic"],
+    "analysis_type": ["Genomics","Transcriptomics", "Epigenomics", "Single-cell Transcriptomics", "Spatial Omics"],
     "disease_type": ["Cancer","Genetic Disorders","Drug Development","Various Diseases"],
     "long_description": "ArrayExpress is suitable if you have microarray data, single-cell transcriptomics data, or other expression data. It is tightly integrated with ENA, any raw reads submitted to ArrayExpress will be put in ENA. ArrayExpress has its own submission portal, [Annotare](https://www.ebi.ac.uk/fg/annotare/login/), where information is available on what can be submitted and how",
     "short_description": "ArrayExpress is suitable if you have microarray data, or other expression data.",
@@ -2576,7 +2576,7 @@
     "id": "arrayexpress",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2625,7 +2625,7 @@
     "id": "empiar",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2665,7 +2665,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2705,7 +2705,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2729,8 +2729,8 @@
       "share",
       "institutional repository"
     ],
-    "images_w_background": "",
-    "images_no_background": "",
+    "images_w_background": "N/A",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://zenodo.org/communities/kth",
     "provider": "KTH",
@@ -2743,7 +2743,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2754,7 +2754,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Genes and genomes","Evolution and phylogeny"],
+    "data_type": ["Genes and Genomes","Evolution and Phylogeny"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Infectious Diseases","Public Health","Various Diseases"],
@@ -2787,7 +2787,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2823,7 +2823,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2855,7 +2855,7 @@
       "registry data"
     ],
     "images_w_background": "images_w_background/fohm.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.folkhalsomyndigheten.se/folkhalsorapportering-statistik/",
     "provider": "Public Health Agency of Sweden",
@@ -2868,7 +2868,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2879,7 +2879,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Evolution and phylogeny"],
+    "data_type": ["Evolution and Phylogeny"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
@@ -2896,7 +2896,7 @@
       "occurrence data"
     ],
     "images_w_background": "images_w_background/gbif.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.gbif.org/",
     "provider": "Global Biodiversity Information Facility",
@@ -2909,7 +2909,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -2920,11 +2920,11 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Genes and genomes","Pathogens"],
+    "data_type": ["Genes and Genomes","Pathogens"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Infectious Diseases"],
-    "long_description": "",
+    "long_description": "N/A",
     "short_description": "An open-source project to harness the scientific and public health potential of pathogen genome data.",
     "search_tags": [
       "pathogens",
@@ -2939,10 +2939,10 @@
       "pathogen monitoring"
     ],
     "images_w_background": "images_w_background/nextstrain_logo.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://nextstrain.org/",
-    "provider": ["Nextstrain"],
+    "provider": "Nextstrain",
     "European": false,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -2952,9 +2952,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry_centre": "N/A",
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -2963,7 +2963,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Chemical biology", "Enzymes, pathways, interactions"],    
+    "data_type": ["Chemical Biology", "Enzymes, Pathways, Interactions"],    
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
@@ -2982,10 +2982,10 @@
       "Chemical Entities of Biological Interest"
     ],
     "images_w_background": "images_w_background/rhea.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.rhea-db.org/",
-    "provider": ["Swiss Institute of Bioinformatics (SIB)"],
+    "provider": "Swiss Institute of Bioinformatics (SIB)",
     "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -2995,9 +2995,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry_centre": "N/A",
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -3006,7 +3006,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Molecular and cellular structures", "Genes and genomes"],
+    "data_type": ["Molecular and Cellular Structures", "Genes and Genomes"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
@@ -3026,10 +3026,10 @@
       "microbiome data"
     ],
     "images_w_background": "images_w_background/mgnify.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/metagenomics/",
-    "provider": ["European Bioinformatics Institute"],
+    "provider": "European Bioinformatics Institute",
     "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -3039,18 +3039,18 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry_centre": "N/A",
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
     "Title": "BioSamples",
     "short_title": "BioSamples",
     "info_type": ["Data repository"],
-    "repository_type": ["Discipline-specific repository"],
+    "repository_type": ["Discipline‑specific repository"],
     "rdm_data_type": ["Sample descriptions"],
-    "data_type": ["Genes and genomes"],
+    "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics", "Spatial Omics"],
     "analysis_type": ["Multiomics", "Spatial Omics"],
     "disease_type": ["Cancer", "Cardiovascular Diseases", "Infectious Diseases"],
@@ -3080,10 +3080,10 @@
       "Genomics"
     ],
     "images_w_background": "images_w_background/BioSamples.png",
-    "images_no_background": "",
+    "images_no_background": "N/A",
     "image_border": true,
     "url": "https://www.ebi.ac.uk/biosamples/",
-    "provider": ["EMBL-EBI"],
+    "provider": "EMBL-EBI",
     "European": true,
     "related": ["isa-tab","ena-checklists"],
     "submission_guidelines": "https://read-docs-biosamples.readthedocs.io/en/latest/",
@@ -3093,9 +3093,9 @@
     "id": "biosamples",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry_centre": "N/A",
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   
   },
@@ -3105,7 +3105,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Phenotypic", "Biobank", "Genes and genomes", "Clinical"],
+    "data_type": ["Phenotypic", "Biobank", "Genes and Genomes", "Clinical"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Cancer", "Cardiovascular Diseases", "Neurological Disorders", "Public Health", "Psychiatric Disorders", "Various Diseases"],
@@ -3142,7 +3142,7 @@
     "images_no_background": "images_no_background/uk_biobank_logo.png",
     "image_border": true,
     "url": "https://www.ukbiobank.ac.uk/",
-    "provider": ["UK Biobank"],
+    "provider": "UK Biobank",
     "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -3152,9 +3152,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry_centre": "N/A",
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -3163,7 +3163,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Genes and genomes", "Clinical"],
+    "data_type": ["Genes and Genomes", "Clinical"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Immunological Diseases"],
@@ -3182,7 +3182,7 @@
     "images_no_background": "images_no_background/skin-sci-foundation.png",
     "image_border": false,
     "url": "https://biohub.skinsciencefoundation.org",
-    "provider": ["Skin Science Foundation"],
+    "provider": "Skin Science Foundation",
     "European": true,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -3192,9 +3192,9 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry_centre": "N/A",
-    "start_date": "N/A",
-    "metadata_source": "N/A",
+    "registry_centre": ["N/A"],
+    "start_date": ["N/A"],
+    "metadata_source": ["N/A"],
     "metadata_url": "N/A"
   },
   {
@@ -3203,7 +3203,7 @@
     "info_type": ["Data repository"],
     "repository_type": ["Discipline‑specific repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Proteins and proteomes"],
+    "data_type": ["Proteins and Proteomes"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Drug Development", "Cancer", "Various Diseases"],
@@ -3226,7 +3226,7 @@
     "images_no_background": "images_no_background/pdb.png",
     "image_border": false,
     "url": "https://www.rcsb.org/",
-    "provider": ["Research Collaboratory for Structural Bioinformatics (RCSB)"],
+    "provider": "Research Collaboratory for Structural Bioinformatics (RCSB)",
     "European": false,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -3236,7 +3236,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -3247,7 +3247,7 @@
     "info_type": ["Data repository"],
     "repository_type": ["Discipline‑specific repository"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Imaging", "Clinical", "Genes and genomes"],
+    "data_type": ["Imaging", "Clinical", "Genes and Genomes"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Cancer"],
@@ -3278,7 +3278,7 @@
     "images_no_background": "images_no_background/tcia.png",
     "image_border": true,
     "url": "https://www.cancerimagingarchive.net/",
-    "provider": ["National Institutes of Health (NIH)"],
+    "provider": "National Institutes of Health (NIH)",
     "European": false,
     "related": ["N/A"],
     "submission_guidelines": "N/A",
@@ -3288,7 +3288,7 @@
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -3327,7 +3327,7 @@
     "images_no_background": "images_no_background/bioimagearchive.png",
     "image_border": false,
     "url": "https://www.ebi.ac.uk/bioimage-archive",
-    "provider": ["EMBL-EBI"],
+    "provider": "EMBL-EBI",
     "European": true,
     "related": ["ome-tiff","ome-zarr", "rembi", "mifa"],
     "submission_guidelines": "https://www.ebi.ac.uk/bioimage-archive/submit",
@@ -3337,7 +3337,7 @@
     "id": "bia",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -3353,16 +3353,16 @@
     "analysis_type": ["Proteomics", "Targeted Proteomics"],
     "disease_type": ["N/A"],
     "long_description": "PeptideAtlas admits SRM/MRM (Selected reaction monitoring/Multiple reaction monitoring) data that does not fit into PRIDE (targeted datasets). Submission is done via [PASSEL](http://www.peptideatlas.org/passel/).",
-    "short_description": "",
+    "short_description": "N/A",
     "search_tags": [
      "Proteomics", 
      "Targeted Proteomics"
     ],
-    "images_w_background": "",
-    "images_no_background": "",
+    "images_w_background": "N/A",
+    "images_no_background": "N/A",
     "image_border": false,
     "url": "http://www.peptideatlas.org/",
-    "provider": ["Institute for Systems Biology"],
+    "provider": "Institute for Systems Biology",
     "European": false,
     "related": ["traml"],
     "submission_guidelines": "http://www.peptideatlas.org/passel/",
@@ -3372,7 +3372,7 @@
     "id": "peptideatlas",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
@@ -3388,7 +3388,7 @@
     "analysis_type": ["N/A"],
     "disease_type": ["N/A"],
     "long_description": "B2SHARE is a user-friendly, reliable and trustworthy way for researchers, scientific communities and citizen scientists to store, publish and share research data in a FAIR way.",
-    "short_description": "",
+    "short_description": "N/A",
     "search_tags": [
      "EUDAT", 
      "B2SHARE",
@@ -3396,21 +3396,21 @@
      "repository",
      "storage"
     ],
-    "images_w_background": "",
-    "images_no_background": "",
+    "images_w_background": "N/A",
+    "images_no_background": "N/A",
     "image_border": false,
     "url": "https://eudat.eu/service-catalogue/b2share-0",
-    "provider": ["EUDAT"],
+    "provider": "EUDAT",
     "European": true,
     "related": ["N/A"],
-    "submission_guidelines": "",
+    "submission_guidelines": "N/A",
     "rdlc_phase": ["Collect", "Share", "Reuse"],
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "OS Monitor"],
     "id": "N/A",
     "cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
+    "registry_centre": ["N/A"],
     "start_date": ["N/A"],
     "metadata_source": ["N/A"],
     "metadata_url": "N/A"
