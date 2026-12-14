@@ -928,7 +928,7 @@
       "N/A"
     ],
     "start_date": [
-      "2019"
+      "N/A"
     ],
     "metadata_source": [
       "VEuPathDB-ontology"
@@ -1016,7 +1016,7 @@
       "N/A"
     ],
     "start_date": [
-      "1993"
+      "N/A"
     ],
     "metadata_source": [
       "ModelCIF"
@@ -1118,7 +1118,7 @@
       "N/A"
     ],
     "start_date": [
-      "1999"
+      "N/A"
     ],
     "metadata_source": [
       "INSDC"
@@ -1201,7 +1201,7 @@
       "N/A"
     ],
     "start_date": [
-      "1995"
+      "N/A"
     ],
     "metadata_source": [
       "PDBx/mmCIF"
@@ -1296,7 +1296,7 @@
       "N/A"
     ],
     "start_date": [
-      "2002"
+      "N/A"
     ],
     "metadata_source": [
       "EMDB data model (XML header)",
@@ -1385,7 +1385,7 @@
       "N/A"
     ],
     "start_date": [
-      "2004"
+      "N/A"
     ],
     "metadata_source": [
       "BioPAX"
@@ -1488,7 +1488,7 @@
       "N/A"
     ],
     "start_date": [
-      "2014"
+      "N/A"
     ],
     "metadata_source": [
       "ProteomeXchange guidelines"
@@ -1579,7 +1579,7 @@
       "N/A"
     ],
     "start_date": [
-      "2008"
+      "N/A"
     ],
     "metadata_source": [
       "DDI Lifecycle 3.3",
@@ -1764,7 +1764,7 @@
       "N/A"
     ],
     "start_date": [
-      "2021"
+      "N/A"
     ],
     "metadata_source": [
       "Darwin Core",
@@ -1848,7 +1848,7 @@
       "N/A"
     ],
     "start_date": [
-      "2025"
+      "N/A"
     ],
     "metadata_source": [
       "DataCite Metadata Schema (InvenioRDM)"
@@ -1931,7 +1931,7 @@
       "N/A"
     ],
     "start_date": [
-      "2020"
+      "N/A"
     ],
     "metadata_source": [
       "DDI Lifecycle 3.3",
