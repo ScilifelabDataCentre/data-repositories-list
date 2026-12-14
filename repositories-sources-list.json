@@ -931,9 +931,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "VEuPathDB-ontology"
+      "N/A"
     ],
-    "metadata_url": "https://github.com/VEuPathDB-ontology/VEuPathDB-ontology"
+    "metadata_url": "N/A"
   },
   {
     "Title": "SWISS-MODEL",
@@ -1019,9 +1019,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "ModelCIF"
+      "N/A"
     ],
-    "metadata_url": "https://github.com/ihmwg/ModelCIF"
+    "metadata_url": "N/A"
   },
   {
     "Title": "Ensembl",
@@ -1121,9 +1121,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "INSDC"
+      "N/A"
     ],
-    "metadata_url": "https://www.insdc.org/about-insdc/"
+    "metadata_url": "N/A"
   },
   {
     "Title": "Protein Data Bank Europe",
@@ -1204,9 +1204,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "PDBx/mmCIF"
+      "N/A"
     ],
-    "metadata_url": "https://mmcif.wwpdb.org/"
+    "metadata_url": "N/A"
   },
   {
     "Title": "Electron Microscopy Data Bank",
@@ -1299,10 +1299,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "EMDB data model (XML header)",
-      "PDBx/mmCIF"
+      "N/A"
     ],
-    "metadata_url": "https://www.ebi.ac.uk/emdb/documentation"
+    "metadata_url": "N/A"
   },
   {
     "Title": "REACTOME",
@@ -1388,9 +1387,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "BioPAX"
+      "N/A"
     ],
-    "metadata_url": "https://www.biopax.org/"
+    "metadata_url": "N/A"
   },
   {
     "Title": "MassIVE",
@@ -1491,9 +1490,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "ProteomeXchange guidelines"
+      "N/A"
     ],
-    "metadata_url": "http://www.proteomexchange.org/docs/guidelines_px.pdf"
+    "metadata_url": "N/A"
   },
   {
     "Title": "Swedish National Data Service",
@@ -1582,10 +1581,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "DDI Lifecycle 3.3",
-      "DataCite"
+      "N/A"
     ],
-    "metadata_url": "https://snd.se/en/describe-and-share-data/metadata"
+    "metadata_url": "N/A"
   },
   {
     "Title": "National Board of Health and Welfare Statistical Databases",
@@ -1767,10 +1765,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "Darwin Core",
-      "EML"
+      "N/A"
     ],
-    "metadata_url": "https://dwc.tdwg.org/"
+    "metadata_url": "N/A/"
   },
   {
     "Title": "KTH Data Repository",
@@ -1851,9 +1848,9 @@
       "N/A"
     ],
     "metadata_source": [
-      "DataCite Metadata Schema (InvenioRDM)"
+      "N/A"
     ],
-    "metadata_url": "https://inveniordm.docs.cern.ch/reference/metadata"
+    "metadata_url": "N/A"
   },
   {
     "Title": "DORIS",
@@ -1934,8 +1931,7 @@
       "N/A"
     ],
     "metadata_source": [
-      "DDI Lifecycle 3.3",
-      "DataCite"
+      "N/A"
     ],
     "metadata_url": "https://snd.se/en/describe-and-share-data/metadata"
   },
