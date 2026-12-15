@@ -2920,7 +2920,7 @@
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Infectious Diseases"],
-    "long_description": "N/A",
+    "long_description": "An open-source project to harness the scientific and public health potential of pathogen genome data by providing real-time tracking of pathogen evolution.",
     "short_description": "An open-source project to harness the scientific and public health potential of pathogen genome data.",
     "search_tags": [
       "pathogens",
@@ -2974,7 +2974,7 @@
       "enzyme annotation",
       "transporter annotation",
       "UniProtKB",
-      "ChEMBI",
+      "ChEBI",
       "Chemical Entities of Biological Interest"
     ],
     "images_w_background": "images_w_background/rhea.png",
