@@ -136,7 +136,7 @@
     "info_type": ["Data source"],
     "repository_type": ["N/A"],
     "rdm_data_type": ["N/A"],
-    "data_type": ["Molecular and Cellular Structures"],
+    "data_type": ["Chemical Biology", "Molecular and Cellular Structures"],
     "study_area": ["N/A"],
     "analysis_type": ["N/A"],
     "disease_type": ["Drug Development", "Cancer", "Various Diseases"],
