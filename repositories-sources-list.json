@@ -2934,7 +2934,7 @@
       "Nextstrain",
       "pathogen monitoring"
     ],
-    "images_w_background": "images_w_background/nextstrain_logo.png",
+    "images_w_background": "images_w_background/nextstrain-logo.png",
     "images_no_background": "N/A",
     "image_border": true,
     "url": "https://nextstrain.org/",
