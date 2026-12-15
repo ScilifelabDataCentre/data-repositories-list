@@ -153,7 +153,7 @@
       "assays"
     ],
     "images_w_background": "images_w_background/ecdb.png",
-    "images_no_background": "",
+    "images_no_background": "images_no_background/ecdb.png",
     "image_border": true,
     "url": "https://ecbd.eu/",
     "provider": "EU-OPENSCREEN ERIC",
@@ -238,7 +238,7 @@
       "Precision Medicine"
     ],
     "images_w_background": "images_w_background/fega-sweden-logo.png",
-    "images_no_background": "",
+    "images_no_background": "images_no_background/fega-sweden-logo.png",
     "image_border": true,
     "url": "https://fega.nbis.se",
     "provider": "National Bioinformatics Infrastructure Sweden (NBIS)",
@@ -283,7 +283,7 @@
       "repository"
     ],
     "images_w_background": "images_w_background/pathogens.png",
-    "images_no_background": "",
+    "images_no_background": "images_no_background/pathogens.png",
     "image_border": true,
     "url": "https://pathogens.se/",
     "provider": "SciLifeLab Data Centre",
@@ -324,7 +324,7 @@
       "pathway"
     ],
     "images_w_background": "",
-    "images_no_background": "",
+    "images_no_background": "images_no_background/metatlas.png",
     "image_border": "",
     "url": "https://metabolicatlas.org/",
     "provider": "National Bioinformatics Infrastructure Sweden & Chalmers University of Technology.",
@@ -371,8 +371,8 @@
       "Legal History",
       "Teaching Materials"
     ],
-    "images_w_background": "",
-    "images_no_background": "",
+    "images_w_background": "images_no_background/oer_commons.png",
+    "images_no_background": "images_no_background/oer_commons_no_bg.png",
     "image_border": "",
     "url": "https://oercommons.org/",
     "provider": "ISKME",
