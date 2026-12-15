@@ -312,7 +312,7 @@
     "analysis_type": [""],
     "disease_type": ["Metabolic Disorders", "Cancer", "Various Diseases"],
     "long_description": "Metabolic Atlas is a web platform integrating open-source genome scale metabolic models (GEMs) for easy browsing and analysis. The goal is to collect curated GEMs, and to bring these models closer to FAIR principles. The website provides visualisations and comparisons of the GEMs, and links to resources, algorithms, other databases, and more general software applications. Metabolic Atlas is intended to be used for applications in metabolomics, clinical chemistry, biomarker discovery and general education. In short, the vision is to create a one-stop-shop for everything metabolism related.",
-    "short_description": "Metabolic Atlas is a platform integrating open-source genome scale metabolic models for browsing and analysis.",
+    "short_description": "A web platform integrating open-source genome scale metabolic models (GEMs) for browsing and analysis.",
     "search_tags": [
       "Systems Biology",
       "Metabolomics",
@@ -325,7 +325,7 @@
     ],
     "images_w_background": "",
     "images_no_background": "",
-    "image_border": true,
+    "image_border": "",
     "url": "https://metabolicatlas.org/",
     "provider": "National Bioinformatics Infrastructure Sweden & Chalmers University of Technology.",
     "European": true,
