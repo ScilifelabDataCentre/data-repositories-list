@@ -266,7 +266,7 @@
     "study_area": ["Genomics"],
     "analysis_type": ["Genomics", "Metagenomics"],
     "disease_type": ["Infectious Diseases"],
-    "long_description": "Visit the Swedish Pathogens Portal in order to find publications about COVID-19/SARS-CoV-2 that involve at least one author affiliated with a Swedish research institution.",
+    "long_description": "The Swedish Pathogens Portal offers direct support for the management, promotion, and connectivity of research resources to anyone involved infectious disease and pandemic preparedness research at a Swedish research institution or university.",
     "short_description": "Facilitates the sharing and promotion of pandemic preparedness and infectious disease data.",
     "search_tags": [
       "Pathogens portal",
