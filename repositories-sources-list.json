@@ -2,8 +2,8 @@
   {
     "title": "GWAS Catalog",
     "short_title": "GWAS Catalog",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["GWAS Summary Statistics"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -24,18 +24,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se", "RDM guidelines"],
     "id": "gwas",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "BioModels",
     "short_title": "BioModels",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Enzymes, Pathways, Interactions"],
     "study_area": ["N/A"],
@@ -56,18 +56,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "biomodels",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "GISAID",
     "short_title": "GISAID",
-    "info_type": ["Data repository"],
-    "repository_type": ["Controlled access repository", "Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Controlled access repository",
     "rdm_data_type": ["Assemblies"],
     "data_type": ["Genes and Genomes", "Clinical", "Phenotypic"],
     "study_area": ["Genomics"],
@@ -88,18 +88,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "gisaid",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "ECDC Tuberculosis",
      "short_title": "ECDC Tuberculosis",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Clinical", "Phenotypic", "Epidemiology"],
     "study_area": ["N/A"],
@@ -120,18 +120,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "ecdc-tuberculosis",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "GENEVESTIGATOR",
     "short_title": "GENEVESTIGATOR",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["Expression Matrices", "Microarray Data", "Single-cell RNA-seq"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -152,18 +152,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "genevestigator",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Alpha Fold Protein Structure Database",
     "short_title": "Alpha Fold",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["Atomic Coordinates"],
     "data_type": ["Proteins and Proteomes", "Molecular and Cellular Structures"],
     "study_area": ["Structural Biology"],
@@ -184,18 +184,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "alphafold-db",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "PRoteomics IDEntifications Archive database",
     "short_title": "PRIDE",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Mass Spectra", "Protein Identifications", "Peptide Identifications"],
     "data_type": ["Proteins and Proteomes"],
     "study_area": ["Proteomics"],
@@ -216,18 +216,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se", "RDM guidelines"],
     "id": "pride",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "DECIPHER",
     "short_title": "DECIPHER",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Genetic Variants"],
     "data_type": ["Genes and Genomes", "Clinical", "Phenotypic"],
     "study_area": ["Genomics"],
@@ -248,18 +248,18 @@
     "topic": ["Sharing human data"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "decipher",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Genomic Data Commons",
     "short_title": "Genomic Data Commons",
-    "info_type": ["Data repository"],
-    "repository_type": ["Controlled access repository", "Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Controlled access repository",
     "rdm_data_type": ["Raw Reads", "Genetic Variants", "Expression Matrices", "Controlled Access Data"],
     "data_type": ["Proteins and Proteomes", "Genes and Genomes", "Clinical"],
     "study_area": ["Genomics"],
@@ -280,18 +280,18 @@
     "topic": ["Sharing human data"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "gdc",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "National Genomics Platform",
     "short_title": "National Genomics Platform",
-    "info_type": ["Data repository"],
-    "repository_type": ["Controlled access repository"],
+    "info_type": "Data repository",
+    "repository_type": "Controlled access repository",
     "rdm_data_type": ["Raw Reads", "Genetic Variants", "Controlled Access Data"],
     "data_type": ["Genes and Genomes", "Clinical"],
     "study_area": ["Genomics"],
@@ -312,18 +312,18 @@
     "topic": ["Sharing human data"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "ngp",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "SciLifeLab Precision Medicine Portal",
     "short_title": "Precision Medicine Portal",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Clinical", "Biobank"],
     "study_area": ["N/A"],
@@ -344,18 +344,18 @@
     "topic": ["Sharing human data"],
     "used_by_service": ["data.scilifelab.se", "RDM guidelines"],
     "id": "precision-medicine-portal",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "The Human Protein Atlas",
     "short_title": "HPA",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["Bioimages", "Expression Matrices"],
     "data_type": ["Proteins and Proteomes", "Imaging"],
     "study_area": ["Proteomics", "Cellular and Molecular Imaging"],
@@ -376,18 +376,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se", "OS Monitor"],
     "id": "hpa",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "BioImage Model Zoo",
     "short_title": "BioImage Model Zoo",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Imaging"],
     "study_area": ["Cellular and Molecular Imaging"],
@@ -408,18 +408,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se", "OS Monitor"],
     "id": "bioimage-model-zoo",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Antimicrobial resistance portal",
     "short_title": "AMR Portal",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["Genotypes"],
     "data_type": ["Genes and Genomes", "Phenotypic"],
     "study_area": ["Genomics"],
@@ -440,18 +440,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "amr-portal",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Ensembl Genomes",
     "short_title": "Ensembl Genomes",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["Assemblies", "Genetic Variants"],
     "data_type": ["Evolution and Phylogeny", "Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -472,18 +472,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "ensembl-genomes",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Chemical Entities of Biological Interest",
     "short_title": "ChEBI",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Chemical Biology", "Molecular and Cellular Structures"],
     "study_area": ["Metabolomics and Exposomics"],
@@ -504,18 +504,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "chebi",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Cellosaurus",
     "short_title": "Cellosaurus",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Molecular and Cellular Structures"],
     "study_area": ["N/A"],
@@ -536,18 +536,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "ECDC Avian Influenza",
     "short_title": "ECDC Avian Influenza",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Clinical", "Phenotypic", "Epidemiology"],
     "study_area": ["N/A"],
@@ -568,18 +568,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "ClinVar",
     "short_title": "ClinVar",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Genetic Variants"],
     "data_type": ["Genes and Genomes", "Clinical"],
     "study_area": ["Genomics"],
@@ -600,18 +600,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Gene Expression Omnibus",
     "short_title": "GEO",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Microarray Data", "Single-cell RNA-seq"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -632,18 +632,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Adipose Tissue Knowledge Portal",
     "short_title": "Adipose Tissue Knowledge Portal",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes", "Genes and Genomes", "Clinical"],
     "study_area": ["Genomics", "Proteomics"],
@@ -664,18 +664,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "SciLifeLab Data Repository",
     "short_title": "SciLifeLab Data Repository",
-    "info_type": ["Data repository"],
-    "repository_type": ["Institutional repository"],
+    "info_type": "Data repository",
+    "repository_type": "Institutional repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["N/A"],
     "study_area": ["N/A"],
@@ -696,18 +696,18 @@
     "topic": ["Sharing code and workflows"],
     "used_by_service": ["data.scilifelab.se", "RDM guidelines"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Figshare",
     "short_title": "Figshare",
-    "info_type": ["Data repository"],
-    "repository_type": ["General-purpose repository"],
+    "info_type": "Data repository",
+    "repository_type": "General-purpose repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["N/A"],
     "study_area": ["N/A"],
@@ -728,18 +728,18 @@
     "topic": ["N/A"],
     "used_by_service": ["RDM guidelines"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "AIDA Data Hub",
     "short_title": "AIDA Data Hub",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["N/A"],
     "study_area": ["N/A"],
@@ -760,18 +760,18 @@
     "topic": ["Sharing human data"],
     "used_by_service": ["data.scilifelab.se", "RDM guidelines"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "The Swedish Reference Genome Portal",
     "short_title": "Swedish Reference Genome Portal",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Assemblies"],
     "study_area": ["Genomics"],
@@ -792,23 +792,18 @@
     "topic": ["N/A"],
     "used_by_service": ["data.scilifelab.se", "RDM guidelines"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
     {
     "title": "VEuPathDB",
     "short_title": "VEuPathDB",
-    "info_type": [
-      "Data repository",
-      "Data source"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "Assemblies",
       "Single-cell RNA-seq",
@@ -918,7 +913,7 @@
       "Pathogens Portal"
     ],
     "id": "veupathdb",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -927,23 +922,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "SWISS-MODEL",
     "short_title": "SWISS-MODEL",
-    "info_type": [
-      "Data source"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "Atomic Coordinates"
     ],
@@ -1006,7 +997,7 @@
       "Pathogens Portal"
     ],
     "id": "swiss-model",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1015,23 +1006,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Ensembl",
     "short_title": "Ensembl",
-    "info_type": [
-      "Data source"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "Assemblies",
       "Genetic Variants"
@@ -1108,7 +1095,7 @@
       "Pathogens Portal"
     ],
     "id": "ensembl",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1117,23 +1104,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Protein Data Bank Europe",
     "short_title": "PDBe",
-    "info_type": [
-      "Data repository"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "Atomic Coordinates",
       "Structure Factors",
@@ -1191,7 +1174,7 @@
       "Pathogens Portal"
     ],
     "id": "pdbe",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1200,23 +1183,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Electron Microscopy Data Bank",
     "short_title": "EMDB",
-    "info_type": [
-      "Data repository"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
     "Density Maps",
     "3D Volume Maps",
@@ -1286,7 +1265,7 @@
       "Pathogens Portal"
     ],
     "id": "emdb",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1295,23 +1274,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "REACTOME",
     "short_title": "Reactome",
-    "info_type": [
-      "Data source"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "N/A"
     ],
@@ -1374,7 +1349,7 @@
       "Pathogens Portal"
     ],
     "id": "reactome",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1383,23 +1358,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "MassIVE",
     "short_title": "MassIVE",
-    "info_type": [
-      "Data repository"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "Mass Spectra",
       "Protein Identifications",
@@ -1477,7 +1448,7 @@
       "Pathogens Portal"
     ],
     "id": "massive",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1486,25 +1457,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Swedish National Data Service",
     "short_title": "SND",
-    "info_type": [
-      "Data repository",
-      "Data source"
-    ],
-    "repository_type": [
-      "General-purpose repository",
-      "Controlled access repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Controlled access repository",
     "rdm_data_type": [
       "Controlled Access Data",
       "Study descriptions"
@@ -1568,7 +1533,7 @@
       "Pathogens Portal"
     ],
     "id": "snd",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1577,23 +1542,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "National Board of Health and Welfare Statistical Databases",
     "short_title": "Socialstyrelsen Statistics",
-    "info_type": [
-      "Data source"
-    ],
-    "repository_type": [
-      "N/A"
-    ],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": [
       "N/A"
     ],
@@ -1647,7 +1608,7 @@
       "Pathogens Portal"
     ],
     "id": "socialstyrelsen",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1656,24 +1617,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Swedish Biodiversity Data Infrastructure",
     "short_title": "SBDI",
-    "info_type": [
-      "Data repository",
-      "Data source"
-    ],
-    "repository_type": [
-      "Discipline‑specific repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": [
       "Count Tables",
       "Bioimages",
@@ -1752,7 +1708,7 @@
       "data.scilifelab.se"
     ],
     "id": "sbdi",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1761,25 +1717,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A/"
+    "registry_metadata_url": "N/A/"
   },
   {
     "title": "KTH Data Repository",
     "short_title": "KTH Data Repository",
-    "info_type": [
-      "Data repository"
-    ],
-    "repository_type": [
-      "Institutional repository",
-      "General-purpose repository",
-      "Controlled access repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Institutional repository",
     "rdm_data_type": [
       "Supplemental data",
       "Controlled Access Data"
@@ -1835,7 +1785,7 @@
       "RDM guidelines"
     ],
     "id": "kth-data-repository",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1844,24 +1794,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "N/A"
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "DORIS",
     "short_title": "DORIS",
-    "info_type": [
-      "Data repository"
-    ],
-    "repository_type": [
-      "General-purpose repository",
-      "Controlled access repository"
-    ],
+    "info_type": "Data repository",
+    "repository_type": "Controlled access repository",
     "rdm_data_type": [
       "Controlled Access Data",
       "Study descriptions"
@@ -1918,7 +1863,7 @@
       "RDM guidelines"
     ],
     "id": "doris",
-    "cohort_classification": [
+    "project_cohort_classification": [
       "N/A"
     ],
     "registry_cohort_category": [
@@ -1927,19 +1872,19 @@
     "registry_centre": [
       "N/A"
     ],
-    "start_date": [
+    "registry_start_year": [
       "N/A"
     ],
-    "metadata_source": [
+    "registry_metadata_source": [
       "N/A"
     ],
-    "metadata_url": "https://snd.se/en/describe-and-share-data/metadata"
+    "registry_metadata_url": "https://snd.se/en/describe-and-share-data/metadata"
   },
   {
     "title": "Infectious Disease Data Observatory",
     "short_title": "IDDO",
-    "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Participant Data"],
     "study_area": ["N/A"],
@@ -1977,18 +1922,18 @@
     "topic": ["Sharing human data"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Resistance Bank",
     "short_title": "Resistance Bank",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Genetic Variants", "Genotypes", "Study descriptions"],
     "data_type": ["Genetic Variants", "Genotypes", "Density Maps", "Study descriptions"],
     "study_area": ["Genomics"],
@@ -2022,18 +1967,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Gemma",
     "short_title": "Gemma",
-    "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Single-cell RNA-seq", "Genetic Variants", "Genotypes"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2067,18 +2012,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Cancer Cell Line Encyclopedia",
     "short_title": "CCLE",
-    "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Genes and Genomes"],
     "data_type": ["Genetic Variants", "Genotypes", "Mass Spectra"],
     "study_area": ["Genomics", "Metabolomics and Exposomics", "Proteomics"],
@@ -2112,18 +2057,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "cBioPortal",
     "short_title": "cBioPortal",
-    "info_type": ["Data source"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data source",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Expression Matrices", "Genetic Variants", "Sample descriptions"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2151,18 +2096,18 @@
     "topic": ["Sharing human data"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "IntAct Molecular Interaction Database",
     "short_title": "IntAct",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Experimental Metadata", "Study descriptions"],
     "data_type": ["Enzymes, Pathways, Interactions"],
     "study_area": ["Proteomics", "Structural Biology"],
@@ -2190,18 +2135,18 @@
     "topic": ["Sharing human data"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Sequence Read Archive",
     "short_title": "SRA",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Raw Reads", "Controlled Access Data", "Experimental Metadata", "Study descriptions", "Sample descriptions"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2232,18 +2177,18 @@
     "topic": ["Sharing human data"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Proteomic Data Commons",
     "short_title": "Proteomic Data Commons",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Expression Matrices", "Protein Identifications", "Mass Spectra", "Experimental Metadata", "Peptide Identifications", "Study descriptions", "Sample descriptions"],
     "data_type": ["Proteins and Proteomes"],
     "study_area": ["Proteomics"],
@@ -2278,18 +2223,18 @@
     "topic": ["Sharing human data"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "European Variation Archive",
     "short_title": "EVA",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Genetic Variants", "Genotypes", "Experimental Metadata", "Study descriptions", "Sample descriptions"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2312,18 +2257,18 @@
     "topic": ["Sharing human data"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal"],
     "id": "eva",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
     {
     "title": "Stockholm University Figshare",
     "short_title": "SU Figshare",
-    "info_type": ["Data repository"],
-    "repository_type": ["Institutional repository", "General-purpose repository"],
+    "info_type": "Data repository",
+    "repository_type": "Institutional repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["General"],
     "study_area": ["N/A"],
@@ -2346,18 +2291,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
     {
     "title": "Zenodo",
     "short_title": "Zenodo",
-    "info_type": ["Data repository"],
-    "repository_type": ["General-purpose repository"],
+    "info_type": "Data repository",
+    "repository_type": "General-purpose repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["N/A"],
     "study_area": ["N/A"],
@@ -2380,18 +2325,18 @@
     "topic": ["Sharing code and workflows"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "MetaboLights",
     "short_title": "MetaboLights",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Mass Spectra", "NMR Spectra", "Metabolite Profiles"],
     "data_type": ["Mass Spectra", "NMR Spectra", "Metabolite Profiles"],
     "study_area": ["Metabolomics and Exposomics"],
@@ -2421,18 +2366,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "OS Monitor"],
     "id": "metabolights",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
     {
     "title": "LIPID Metabolites And Pathways Strategy",
     "short_title": "LIPID MAPS",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Chemical Biology","Molecular and Cellular Structures"],
     "study_area": ["N/A"],
@@ -2466,18 +2411,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "OS Monitor"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "European Genome-phenome Archive",
     "short_title": "EGA",
-    "info_type": ["Data repository"],
-    "repository_type": ["Controlled access repository"],
+    "info_type": "Data repository",
+    "repository_type": "Controlled access repository",
     "rdm_data_type": ["Raw Reads", "Genotypes","Controlled Access Data"],
     "data_type": ["Genes and Genomes","Phenotypic","Clinical"],
     "study_area": ["Genomics"],
@@ -2512,18 +2457,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal"],
     "id": "ega",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "ArrayExpress",
     "short_title": "ArrayExpress",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Expression Matrices", "Count Tables", "Raw Reads", "Single-cell RNA-seq", "Microarray Data"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics"],
@@ -2570,18 +2515,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "arrayexpress",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Electron Microscopy Public Image Archive",
     "short_title": "EMPIAR",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Raw Images", "Bioimages"],
     "data_type": ["Imaging"],
     "study_area": ["Structural Biology", "Cellular and Molecular Imaging"],
@@ -2619,18 +2564,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "empiar",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Dryad Digital Repository",
     "short_title": "Dryad",
-    "info_type": ["Data repository"],
-    "repository_type": ["General-purpose repository"],
+    "info_type": "Data repository",
+    "repository_type": "General-purpose repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["General"],
     "study_area": ["N/A"],
@@ -2659,18 +2604,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Mendeley Data",
     "short_title": "Mendeley Data",
-    "info_type": ["Data repository"],
-    "repository_type": ["General-purpose repository"],
+    "info_type": "Data repository",
+    "repository_type": "General-purpose repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["General"],
     "study_area": ["N/A"],
@@ -2699,18 +2644,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "KTH Zenodo community",
     "short_title": "KTH Zenodo community",
-    "info_type": ["Data repository"],
-    "repository_type": ["Institutional repository"],
+    "info_type": "Data repository",
+    "repository_type": "Institutional repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["General"],
     "study_area": ["N/A"],
@@ -2737,18 +2682,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "SILVA",
     "short_title": "SILVA",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes","Evolution and Phylogeny"],
     "study_area": ["N/A"],
@@ -2781,18 +2726,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "BBMRI-ERIC",
     "short_title": "BBMRI-ERIC",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Biobank"],
     "study_area": ["N/A"],
@@ -2817,18 +2762,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Public Health Agency of Sweden",
     "short_title": "Public Health Agency of Sweden",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Clinical","Epidemiology"],
     "study_area": ["N/A"],
@@ -2862,18 +2807,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Global Biodiversity Information Facility",
     "short_title": "GBIF",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Evolution and Phylogeny"],
     "study_area": ["N/A"],
@@ -2903,18 +2848,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
  {
     "title": "Nextstrain",
     "short_title": "Nextstrain",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes","Pathogens"],
     "study_area": ["N/A"],
@@ -2946,18 +2891,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Rhea",
     "short_title": "Rhea",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Chemical Biology", "Enzymes, Pathways, Interactions"],    
     "study_area": ["N/A"],
@@ -2989,18 +2934,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "MGnify",
     "short_title": "MGnify",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Molecular and Cellular Structures", "Genes and Genomes"],
     "study_area": ["N/A"],
@@ -3033,18 +2978,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "BioSamples",
     "short_title": "BioSamples",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Sample descriptions"],
     "data_type": ["Genes and Genomes"],
     "study_area": ["Genomics", "Spatial Omics"],
@@ -3087,19 +3032,19 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "biosamples",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   
   },
   {
     "title": "UK Biobank",
     "short_title": "UK Biobank",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Phenotypic", "Biobank", "Genes and Genomes", "Clinical"],
     "study_area": ["N/A"],
@@ -3146,18 +3091,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Skin Science Foundation Bioinformatics Hub",
     "short_title": "Skin Science Foundation Bioinformatics Hub",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Genes and Genomes", "Clinical"],
     "study_area": ["N/A"],
@@ -3186,18 +3131,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Protein Data Bank",
     "short_title": "Protein Data Bank",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and Proteomes"],
     "study_area": ["N/A"],
@@ -3230,18 +3175,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Cancer Imaging Archive",
     "short_title": "Cancer Imaging Archive",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Imaging", "Clinical", "Genes and Genomes"],
     "study_area": ["N/A"],
@@ -3282,18 +3227,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Precision Medicine Portal", "OS Monitor"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "BioImage Archive",
     "short_title": "BioImage Archive",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Bioimages"],
     "data_type": ["Imaging"],
     "study_area": ["Cellular and Molecular Imaging"],
@@ -3331,18 +3276,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "Pathogens Portal", "Precision Medicine Portal", "OS Monitor"],
     "id": "bia",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "PeptideAtlas",
     "short_title": "PeptideAtlas",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["SRM/MRM Mass Spectra", "Protein Identifications"],
     "data_type": ["N/A"],
     "study_area": ["Proteomics"],
@@ -3366,18 +3311,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines"],
     "id": "peptideatlas",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "B2SHARE",
     "short_title": "B2SHARE",
-    "info_type": ["Data repository"],
-    "repository_type": ["General-purpose repository"],
+    "info_type": "Data repository",
+    "repository_type": "General-purpose repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["N/A"],
     "study_area": ["N/A"],
@@ -3404,18 +3349,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "OS Monitor"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
     "registry_centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
     {
     "title": "Researchdata.se",
     "short_title": "Researchdata.se",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Raw Reads", "Assemblies", "Single-cell RNA-seq", "Controlled Access Data", "Expression Matrices", "Count Tables", "Genetic Variants", "Genotypes", "GWAS Summary Statistics", "Microarray Data", "Density Maps", "Raw Images", "Bioimages", "3D Volume Maps", "Atomic Coordinates", "Protein Identifications", "Structure Factors", "Mass Spectra", "NMR Spectra", "Metabolite Profiles", "Experimental Metadata", "SRM/MRM Mass Spectra", "Peptide Identifications", "Study descriptions", "Supplemental data", "Sample descriptions", "N/A"],
     "study_area": ["N/A"],
@@ -3447,18 +3392,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "SCAPIS database",
     "short_title": "SCAPIS database",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Imaging","Chemical biology","Clinical","Genes and genomes","Biobank"],
     "study_area": ["N/A"],
@@ -3489,18 +3434,18 @@
     "topic": ["N/A"],
     "used_by_service":["Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Orphadata Science",
     "short_title": "Orphadata Science",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Genes and genomes","Clinical","Phenotypic","Biobank"],
     "study_area": ["N/A"],
@@ -3529,18 +3474,18 @@
     "topic": ["N/A"],
     "used_by_service":["Precision Medicine Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "CATH/Gene3D",
     "short_title": "CATH/Gene3D",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Molecular and cellular structures","Proteins and proteomes","Evolution and phylogeny"],
     "study_area": ["N/A"],
@@ -3572,18 +3517,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "OS Monitor"],
     "id": "Used in field called related",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "BioStudies",
     "short_title": "BioStudies",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Study descriptions", "Supplemental data", "Sample descriptions"],
     "study_area": ["N/A"],
@@ -3613,18 +3558,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "European Nucleotide Archive",
     "short_title": "ENA",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Raw Reads", "Assemblies"],
     "data_type": ["Genes and genomes"],
     "study_area": ["Genomics", "Metagenomics", "Spatial Omics"],
@@ -3674,18 +3619,18 @@
     "topic": ["Sharing code and workflows", "Sharing human data", "N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "ena",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "ChEMBL",
     "short_title": "ChEMBL",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Molecular and cellular structures","Genes and genomes","Enzymes, pathways, interactions","Chemical biology"],
     "study_area": ["N/A"],
@@ -3722,18 +3667,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Cancer Genome Atlas",
     "short_title": "Cancer Genome Atlas",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and proteomes","Genes and genomes"],
     "study_area": ["N/A"],
@@ -3774,18 +3719,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se","Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "PRoteomics IDEntifications Archive database",
     "short_title": "PRIDE",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Mass Spectra", "Protein Identifications", "Peptide Identifications"],
     "data_type": ["Proteins and proteomes"],
     "study_area": ["Proteomics", "Single-cell Proteomics", "Spatial Omics"],
@@ -3816,18 +3761,18 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "Used in field called related",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Statistics Sweden",
     "short_title": "Statistics Sweden",
-    "info_type": ["Data source"],
-    "repository_type": ["N/A"],
+    "info_type": "Data source",
+    "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
     "data_type": ["General"],
     "study_area": ["N/A"],
@@ -3856,18 +3801,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "Uniprot",
     "short_title": "Uniprot",
-    "info_type": ["Data repository"],
-    "repository_type": ["Discipline‑specific repository"],
+    "info_type": "Data repository",
+    "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Proteins and proteomes","Enzymes, pathways, interactions"],
     "study_area": ["N/A"],
@@ -3904,18 +3849,18 @@
     "topic": ["N/A"],
     "used_by_service":["data.scilifelab.se","Precision Medicine Portal", "Pathogens Portal"],
     "id": "Used in field called related",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   },
   {
     "title": "KI Data Repository",
     "short_title": "KI Data Repository",
-    "info_type": ["Data repository"],
-    "repository_type": ["Institutional repository"],
+    "info_type": "Data repository",
+    "repository_type": "Institutional repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Raw Reads", "Assemblies", "Single-cell RNA-seq", "Controlled Access Data", "Expression Matrices", "Count Tables", "Genetic Variants", "Genotypes", "GWAS Summary Statistics", "Microarray Data", "Density Maps", "Raw Images", "Bioimages", "3D Volume Maps", "Atomic Coordinates", "Protein Identifications", "Structure Factors", "Mass Spectra", "NMR Spectra", "Metabolite Profiles", "Experimental Metadata", "SRM/MRM Mass Spectra", "Peptide Identifications", "Study descriptions", "Supplemental data", "Sample descriptions", "N/A"],
     "study_area": ["Cellular and Molecular Imaging", "Genomics", "Metabolomics and Exposomics", "Proteomics", "Spatial Omics", "Structural Biology", "N/A"],
@@ -3942,11 +3887,11 @@
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines", "data.scilifelab.se"],
     "id": "N/A",
-    "cohort_classification": ["N/A"],
+    "project_cohort_classification": ["N/A"],
     "registry_cohort_category": ["N/A"],
-    "registry centre": ["N/A"],
-    "start_date": ["N/A"],
-    "metadata_source": ["N/A"],
-    "metadata_url": "N/A"
+    "registry_centre": ["N/A"],
+    "registry_start_year": ["N/A"],
+    "registry_metadata_source": ["N/A"],
+    "registry_metadata_url": "N/A"
   }
 ]
