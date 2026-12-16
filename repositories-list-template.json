@@ -27,7 +27,7 @@
     "submission_guidelines": "url to submission guidelines",
     "rdlc_phase": ["Share", "Reuse"],
     "topic": ["Sharing code and workflows", "Sharing human data", "N/A", "Another topic that you SPECIFICALLY intend to pull for the service"],
-    "used_by_service":["RDM guidelines", "data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
+    "used_by_service":["RDM guidelines - data type guide", "RDM guidelines - resources", "data.scilifelab.se", "OS Monitor", "Precision Medicine Portal", "Pathogens Portal"],
     "id": "rdm specific field only used by rdm guidelines team. Should be N/A unless they decide otherwise",
     "project_cohort_classification": ["biobank_study", "cohort_infrastructure", "disease_specific_cohort", "population_cohort", "N/A"],
     "registry_cohort_category": ["National cancer quality registry", "National quality registry", "Other quality registry", "research_cohort", "N/A"],
