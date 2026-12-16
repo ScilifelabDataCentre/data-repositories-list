@@ -3362,7 +3362,7 @@
     "European": false,
     "related": ["traml"],
     "submission_guidelines": "http://www.peptideatlas.org/passel/",
-    "rdlc_phase": ["Share", "Reuse"],
+    "rdlc_phase": ["N/A"],
     "topic": ["N/A"],
     "used_by_service":["RDM guidelines"],
     "id": "peptideatlas",
