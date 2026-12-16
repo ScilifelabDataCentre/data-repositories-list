@@ -3354,7 +3354,7 @@
      "Proteomics", 
      "Targeted Proteomics"
     ],
-    "images_w_background": "N/A",
+    "images_w_background": "images_w_background/PeptideAtlas.png",
     "images_no_background": "N/A",
     "image_border": false,
     "url": "http://www.peptideatlas.org/",
