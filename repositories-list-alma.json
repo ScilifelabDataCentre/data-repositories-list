@@ -241,7 +241,7 @@
     "images_no_background": "images_no_background/fega-sweden-logo.png",
     "image_border": true,
     "url": "https://fega.nbis.se",
-    "provider": "National Bioinformatics Infrastructure Sweden (NBIS)",
+    "provider": "ELIXIR Sweden",
     "European": true,
     "related": ["fastq", "bam", "fasta", "vcf", "gwas-ssf"],
     "submission_guidelines": "https://fega.nbis.se/submission/",
