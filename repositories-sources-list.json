@@ -557,7 +557,7 @@
     "short_description": "Avian influenza information, confirmed human cases and surveillance guidelines.",
     "search_tags": ["infectious", "disease", "influenza", "avian influenza", "zoonotic", "zoonoses", "surveillance", "European", "reports", "ECDC", "Clinical", "Phenotypic", "Epidemiology"],
     "images_w_background": "images_w_background/ecdc.png",
-    "images_no_background": "ecdc.png",
+    "images_no_background": "images_no_background/ecdc.png",
     "image_border": true,
     "url": "https://www.ecdc.europa.eu/en/avian-influenza-humans/surveillance-and-disease-data",
     "provider": "N/A",
