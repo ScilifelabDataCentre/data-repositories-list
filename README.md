@@ -1,4 +1,4 @@
-# List of data sources and repositories
+# List of data repositories, data sources and registries
 
 This repository holds the list of data sources and data repositories. It is the single source of truth related to lists of these items. It should be used by all SciLifeLab Data Centre Services aiming to provide information on data sources and data repositories, and no other lists should be created. Any queries, questions, or requests should be listed as issues in this repository. 
 
@@ -19,7 +19,7 @@ repository_type: The type of data repository i.e. controlled access, discipline-
 - An institutional repository is offered by a given institution e.g. SciLifeLab Data Repository. 
 - A general-purpose repository accept datasets regardless of discipline or institution. e.g. Zenodo.
 
-rdm_data_type: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "General" for items with repository_type equal to "Institutional repository" or "General-purpose repository". This field is only used by RDM guidelines - data type guide.
+rdm_data_type: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "N/A" for items with repository_type equal to "Institutional repository" or "General-purpose repository". This field is only used by RDM guidelines - data type guide.
 
 data_type: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "General" for items with repository_type equal to "Institutional repository" or "General-purpose repository".
 
@@ -35,9 +35,9 @@ short_description: Short version of the long description. Limited to around 100 
 
 search_tags: Search keywords relevant for the repository/source/registry.
 
-images_w_background: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background (pathogens and data services portal).
+images_w_background: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. This field is currently only used by Data Services Portal and Pathogens Portal.
 
-images_no_background: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background (precision medicine portal).
+images_no_background: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. This field is currently only used by Precision Medicine Portal.
 
 image_border: True/false field. An image border can be desirable if the image has a white background, so that the edges are clear on a white website page. Set false for items without images or without background.
 
