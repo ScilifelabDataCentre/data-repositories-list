@@ -19,9 +19,9 @@ Use the information below to understand what each variable name means, and what 
 - An institutional repository is offered by a given institution e.g. SciLifeLab Data Repository. 
 - A general-purpose repository accept datasets regardless of discipline or institution. e.g. Zenodo.
 
-**rdm_data_type**: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "N/A" for items with repository_type equal to "Institutional repository" or "General-purpose repository". This field is only used by RDM guidelines - data type guide.
+**rdm_data_type**: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "N/A" when repository_type is "Institutional repository" or "General-purpose repository". *This field is only used by RDM guidelines - data type guide.*
 
-**data_type**: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "General" for items with repository_type equal to "Institutional repository" or "General-purpose repository".
+**data_type**: Data types relevant for the repository/source/registry. Use only the options available in the template's list. Set "General" when repository_type is "Institutional repository" or "General-purpose repository".
 
 **study_area**: Study area relevant for the repository/source/registry. Use only the options available in the template's list. 
 
@@ -35,9 +35,9 @@ Use the information below to understand what each variable name means, and what 
 
 **search_tags**: Search keywords relevant for the repository/source/registry.
 
-**images_w_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. This field is currently only used by Data Services Portal and Pathogens Portal.
+**images_w_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. *This field is currently only used by Data Services Portal and Pathogens Portal.*
 
-**images_no_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. This field is currently only used by Precision Medicine Portal.
+**images_no_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. *This field is currently only used by Precision Medicine Portal.*
 
 **image_border**: True/false field. An image border can be desirable if the image has a white background, so that the edges are clear on a white website page. Set false for items without images or without background.
 
@@ -47,31 +47,31 @@ Use the information below to understand what each variable name means, and what 
 
 **european**: True/false field. State whether the repository/source/registry is european or not. Set true if from a european country (including UK), or if referencing only the European arm of something (e.g. PDBe).
 
-**related**: Related file formats and metadata standards. Set "N/A" as this is up to the RDM guidelines team to decide and they can set during PR review. This field is only used by RDM guidelines - data type guide.
+**related**: Related file formats and metadata standards. Set "N/A" as this is up to the RDM guidelines team to decide, and they will set it upon PR review. *This field is only used by RDM guidelines - data type guide.*
 
-**submission_guidelines**: URL to repository submission guidelines. Add help docs containing submission advice if there are no clear submission guides. This field should only be filled out when the info_type is "Data repository", set N/A if other info_type. 
+**submission_guidelines**: URL to repository submission guidelines. Add help docs containing submission advice if there are no clear submission guides. Set "N/A" when info_type is "Data source" or "Registry".
 
 **rdlc_phase**: Research data life cycle phase where repository/source/registry is relevant. Set "Share", "Reuse" when info_type is "Data repository". Set "Reuse" when info_type is "Data source" or "Registry".
 
-**topic**: States under which topics on the RDM guidelines where the item should appear. This field is currently only used by RDM guidelines - resources.
+**topic**: States under which topics on the RDM guidelines where the item should appear. *This field is currently only used by RDM guidelines - resources.*
 - Sharing code and workflows: https://rdm-guidelines.scilifelab.se/topics/sharing-code-workflows/
 - Sharing human data: https://rdm-guidelines.scilifelab.se/topics/sharing-human-data/
 
 **used_by_service**: List all of the services that use this item on their website. Use only values within the template. 
 
-**id**: Used in field called related. Set "N/A" as this is up to the RDM guidelines team to decide, and they will set it upon PR review. This field is only used by RDM guidelines - data type guide.
+**id**: Used in field called related. Set "N/A" as this is up to the RDM guidelines team to decide, and they will set it upon PR review. *This field is only used by RDM guidelines - data type guide.*
 
-**project_cohort_classification**: Registry cohort classification. This field should only be filled out when the info_type is "Registry", set N/A if other info_type.
+**project_cohort_classification**: Registry cohort classification. Set "N/A" when info_type is "Data Repository" or "Data source".
 
-**registry_cohort_category**: Registry cohort category. This field should only be filled out when the info_type is "Registry", set N/A if other info_type. 
+**registry_cohort_category**: Registry cohort category. Set "N/A" when info_type is "Data Repository" or "Data source".
 
-**registry_centre**: Registry centre with the registry. This field should only be filled out when the info_type is "Registry", set N/A if other info_type.  
+**registry_centre**: Registry centre with the registry. Set "N/A" when info_type is "Data Repository" or "Data source".
 
-**registry_start_year**: Clinical registry start year. This field should only be filled out when the info_type is "Registry", set N/A if other info_type.  
+**registry_start_year**: Clinical registry start year. Set "N/A" when info_type is "Data Repository" or "Data source".
 
-**registry_metadata_source**: Source of registry or SND metadata for registries / research cohorts respectively. This field should only be filled out when the info_type is "Registry", set N/A if other info_type. 
+**registry_metadata_source**: Source of registry or SND metadata for registries / research cohorts respectively. Set "N/A" when info_type is "Data Repository" or "Data source".
 
-**registry_metadata_url**: URL for the metadata source. This field should only be filled out when the info_type is "Registry", set N/A if other info_type. 
+**registry_metadata_url**: URL for the metadata source. Set "N/A" when info_type is "Data Repository" or "Data source".
 
 
 ## Services using this list
