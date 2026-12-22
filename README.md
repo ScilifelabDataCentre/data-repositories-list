@@ -37,7 +37,7 @@ Use the information below to understand what each variable name means, and what 
 
 **images_w_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. *This field is currently only used by Data Services Portal and Pathogens Portal.*
 
-**images_no_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image with a background. *This field is currently only used by Precision Medicine Portal.*
+**images_no_background**: Relative filepath to image in images_w_background folder. Only needed where it is used by a sevices that requires an image without a background. *This field is currently only used by Precision Medicine Portal.*
 
 **image_border**: True/false field. An image border can be desirable if the image has a white background, so that the edges are clear on a white website page. Set false for items without images or without background.
 
