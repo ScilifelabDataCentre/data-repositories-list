@@ -2573,7 +2573,7 @@
   },
   {
     "title": "Dryad Digital Repository",
-    "short_title": "Dryad",
+    "short_title": "Dryad Digital Repository",
     "info_type": "Data repository",
     "repository_type": "General-purpose repository",
     "rdm_data_type": ["N/A"],
@@ -3100,7 +3100,7 @@
   },
   {
     "title": "Skin Science Foundation Bioinformatics Hub",
-    "short_title": "Skin Science Foundation Bioinformatics Hub",
+    "short_title": "SSF Bioinformatics Hub",
     "info_type": "Data source",
     "repository_type": "N/A",
     "rdm_data_type": ["N/A"],
