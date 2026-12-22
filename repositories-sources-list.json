@@ -1883,7 +1883,7 @@
   {
     "title": "Infectious Disease Data Observatory",
     "short_title": "IDDO",
-    "info_type": "Data source",
+    "info_type": "Data repository",
     "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["N/A"],
     "data_type": ["Participant Data"],
@@ -2144,7 +2144,7 @@
   },
   {
     "title": "Sequence Read Archive",
-    "short_title": "SRA",
+    "short_title": "Sequence Read Archive",
     "info_type": "Data repository",
     "repository_type": "Discipline‑specific repository",
     "rdm_data_type": ["Raw Reads", "Controlled Access Data", "Experimental Metadata", "Study descriptions", "Sample descriptions"],
